@@ -1,0 +1,12 @@
+# TA Analysis System — 桌面版依赖
+# 数值库版本与旧平台基线（ta_dashboard .venv）保持一致，用于新旧数值对照
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.6
+
+# 界面
+PySide6>=6.6
+pyqtgraph>=0.13
+
+# 公式图片（LaTeX 渲染成透明高清 PNG）
+matplotlib>=3.8
